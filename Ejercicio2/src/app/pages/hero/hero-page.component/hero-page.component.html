@@ -1,0 +1,31 @@
+<h1>Hero Page</h1>
+<hr>
+
+<div class="card">
+    <div class="card-body">
+        <h3 class="card-title">{{ name() }}</h3>
+
+        <dl>
+            <dt>Nombre:</dt>
+            <dd>{{ name() }}</dd>
+
+            <dt>Edad:</dt>
+            <dd>{{ age() }}</dd>
+
+            <dt>Descripción:</dt>
+            <dd>{{ getHeroDescription() }}</dd>
+        </dl>
+
+        <button (click)="changeHero()" class="btn btn-primary mx-2">
+            Cambiar Héroe
+        </button>
+
+        <button (click)="changeAge()" class="btn btn-warning mx-2">
+            Cambiar Edad
+        </button>
+
+        <button (click)="resetForm()" class="btn btn-secondary mx-2">
+            Reset Form
+        </button>
+    </div>
+</div>
